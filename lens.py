@@ -20,6 +20,6 @@ def print_line_lengths(filename):
 
 
 if __name__ == "__main__":
-    filename = "datasektionen copy.txt"
+    filename = "datasektionen.txt"
     print(f"Reading lens of file: {filename}")
     print_line_lengths(filename)
